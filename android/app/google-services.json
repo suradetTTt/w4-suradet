@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "385337962429",
+    "project_id": "w4-17-suradet",
+    "storage_bucket": "w4-17-suradet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385337962429:android:a21416ad1f3d70a9e02cd4",
+        "android_client_info": {
+          "package_name": "com.example.w4_17_suradet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEhs0ZZUgDnbg35rZ6yORsNGLpVAZEYM4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
